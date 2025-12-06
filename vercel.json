@@ -1,6 +1,5 @@
 {
   "buildCommand": "cd client && npm install && npm run build",
   "outputDirectory": "client/build",
-  "devCommand": "cd client && npm start",
-  "installCommand": "npm install && cd client && npm install"
+  "installCommand": "cd client && npm install"
 }
